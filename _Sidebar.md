@@ -1,6 +1,8 @@
 <hr>
 
-## [Home](https://github.com/anuva312/ImageUploader-devChallenges/wiki)
+## [Image Uploader](https://github.com/anuva312/ImageUploader-devChallenges)
+
+## [API Documentation](https://github.com/anuva312/ImageUploader-devChallenges/wiki)
 
 ## Available APIs
 
