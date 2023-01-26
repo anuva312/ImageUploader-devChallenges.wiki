@@ -1,8 +1,8 @@
-## [Home](https://github.com/anuva312/ImageUploader-devChallenges/wiki)
-
 <hr>
 
-## **Available APIs**
+## [Home](https://github.com/anuva312/ImageUploader-devChallenges/wiki)
+
+## Available APIs
 
 - ### [Get All Images](https://github.com/anuva312/ImageUploader-devChallenges/wiki/Get-All-Images)
 - ### [Get An Image By Id](https://github.com/anuva312/ImageUploader-devChallenges/wiki/Get-An-Image-By-Id)
